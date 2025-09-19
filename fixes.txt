@@ -1,2 +1,3 @@
 i am a fix file which will be used to fix the bug 
 thanks
+another bug got fixed
